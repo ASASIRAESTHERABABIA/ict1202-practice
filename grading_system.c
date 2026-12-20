@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+int main()
+{
+    int marks;
+    printf("Enter student marks: ");
+
+    if (scanf("%d", &marks) != 1)
+    {
+        printf("Error: Invalid input for marks!\n");
+        return 1;
+    }
+
+    if (marks >= 80 && marks <= 100)
+        printf("GRADE: A");
+    else if (marks >= 70 && marks <= 79)
+        printf("GRADE: B");
+    else if (marks >= 60 && marks <= 69)
+        printf("GRADE: C");
+    else if (marks >= 50 && marks <= 59)
+        printf("GRADE: D");
+    else   if (marks >= 0 && marks <= 49)
+        printf("GRADE: F");
+    else  
+        printf("invaild marks");
+    
+    
+    
+
+    return 0;
+}
